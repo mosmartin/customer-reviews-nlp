@@ -1,5 +1,6 @@
 # Python-generated files
 __pycache__/
+*.py[cod]
 *.py[oc]
 build/
 dist/
@@ -8,3 +9,26 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environment
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Development tools
+.vscode/
+.idea/
+.pytest_cache/
+.ruff_cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
