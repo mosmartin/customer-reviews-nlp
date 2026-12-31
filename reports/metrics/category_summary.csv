@@ -1,0 +1,7 @@
+cluster,meta_category,product_groups,total_reviews,mean_silhouette,ambiguous_groups,requires_review,review_percentage
+0,Fire Tablets & Kids Edition,11,2724,0.3123891569529929,0,0,7.867148014440434
+1,Streaming & Smart Home Devices,20,9431,0.10834237035102061,2,5,27.23754512635379
+2,Fire & HD Tablets,17,14524,0.26727270172433487,0,0,41.94657039711191
+3,Echo Devices,5,3309,0.680504005392898,0,0,9.556678700361012
+4,Kindle E-readers & Accessories,22,4313,0.010860387040897049,11,11,12.456317689530685
+5,"Chargers, Cables & Accessories",10,324,0.07114175845937966,1,7,0.9357400722021662
